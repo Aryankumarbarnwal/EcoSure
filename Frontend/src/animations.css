@@ -1,0 +1,31 @@
+/* Globe specific animations */
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(59, 130, 246, 0.5); }
+  50% { box-shadow: 0 0 40px rgba(59, 130, 246, 0.8); }
+}
+
+.globe-container {
+  animation: pulse-glow 4s ease-in-out infinite;
+}
+
+/* Touch feedback */
+.touch-active {
+  cursor: grabbing !important;
+}
+
+/* Smooth transitions */
+.globe-transition {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .globe-container {
+    height: 400px !important;
+  }
+  
+  .globe-controls {
+    transform: scale(0.9);
+    transform-origin: top left;
+  }
+}
